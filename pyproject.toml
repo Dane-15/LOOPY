@@ -1,0 +1,23 @@
+
+[project]
+name = "loopy"
+version = "0.1.0"
+description = "Plastic Bottle Recycling and Digital Reward System"
+requires-python = ">=3.12"
+dependencies = [
+    "flet==0.86.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
